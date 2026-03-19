@@ -149,3 +149,4 @@ Pre-seeded dark web entities:
 - Python 3.10+ (backend)
 - Modern browser: Chrome, Firefox, or Edge (frontend)
 - Internet connection (for CDN libraries on first load)
+Added new feature
